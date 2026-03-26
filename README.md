@@ -135,7 +135,7 @@ This lab demonstrates the importance of selecting appropriate regression techniq
 ## Repository Structure
 
 ```
-MSCS_634_Lab_4_Regression_Analysis/
+MSCS_634_Lab_4/
 │
 ├── MSCS_634_Lab_4_Regression_Analysis.ipynb
 ├── README.md
