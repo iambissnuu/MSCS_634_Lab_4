@@ -2,9 +2,9 @@
 
 ## Regression Analysis and Regularization Techniques
 
-**Name:** Bishnu Sharma
-**Course:** MSCS 634 – Data Mining
-**Assignment:** Lab 4
+### **Name:** Bishnu Sharma
+### **Course:** MSCS 634 – Data Mining
+### **Assignment:** Lab 4
 
 ---
 
